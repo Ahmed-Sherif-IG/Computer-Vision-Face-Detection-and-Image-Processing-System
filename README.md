@@ -67,6 +67,14 @@ Face detection is implemented using a Haar cascade classifier, allowing the syst
 
 ---
 
+## Known Issues
+
+- Face detection may be inconsistent in low lighting  
+- Performance may vary depending on device  
+- Limited accuracy compared to modern deep learning models  
+
+---
+
 ## Future Improvements
 
 - Add adjustable pixelation block sizes for more flexible filtering  
